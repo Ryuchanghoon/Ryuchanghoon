@@ -38,7 +38,7 @@ Previous Research : Disaster Prevention AI
 
   <tr>
     <td align="center">MIEL</td>
-    <td align="center">Research Intern</td>
+    <td align="center">Researcher</td>
     <td align="center">2026.03 ~ </td>
   </tr>
   <tr>
