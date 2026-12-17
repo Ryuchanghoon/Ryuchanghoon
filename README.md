@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center" style="font-size: 20px;">
   기술보다 <b>문제의 목적</b>을 먼저 바라보고<br>
   주어진 제약 안에서 <b>최적의 해법</b>을 도출하며<br>
   누구에게나 배우는 <b>AI 연구자</b>
@@ -19,7 +19,7 @@ Engaged in Now : Medical Vision AI<br>
 Previous Research : Disaster Prevention AI
 </strong></p>
 
-<p><strong> Story : <a href="https://velog.io/@fbckdgns3">Linear_RCH</a></strong></p>
+<p><strong> Story : <a href="https://velog.io/@fbckdgns3">Linear_ReaCH</a></strong></p>
 
 <p><strong> Contact :
   <a href="mailto:fbckdgns3@naver.com">fbckdgns3@naver.com</a></strong>
